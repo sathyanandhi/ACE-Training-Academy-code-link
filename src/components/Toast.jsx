@@ -11,7 +11,7 @@ export default function Toast({ message, onClose }) {
         <span>{message}</span>
         <button 
           onClick={onClose} 
-          style={{ background: 'transparent', border: 'none', color: '#94a3b8', cursor: 'pointer', marginLeft: '8px' }}
+          style={{ background: 'transparent', border: 'none', color: '#475569', cursor: 'pointer', marginLeft: '8px' }}
           aria-label="Dismiss notification"
         >
           <X size={16} />

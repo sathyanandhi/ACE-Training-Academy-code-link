@@ -1,13 +1,13 @@
-# ACE Training and Placement Academy (ATP) - Frontend
+# ACE Embedded Training and Placement Academy - Frontend
 
-Official frontend web application for **Ace Training and Placement Academy** — India's premier all-women elite training and placement academy in real-time embedded systems, firmware engineering, and hardware-software integration.
+Official frontend web application for **ACE Embedded Training and Placement Academy** — India's premier all-women elite training and placement academy in real-time embedded systems, firmware engineering, and hardware-software integration.
 
 ---
 
 ## 🌟 Key Sections & Included Information
 
 1. **Header Navigation (`Navbar`)**:
-   - Brand logo with circuit badge: **ACE ACADEMY** &bull; *Training & Placement*
+   - Brand logo with circuit badge: **ACE EMBEDDED** &bull; *Training & Placement Academy*
    - Smooth navigation links: About Us, Why Ace?, Hardware Labs, Admissions, Pollachi Campus, Contact.
    - Quick CTAs: Direct Counseling booking and "Apply Now" buttons.
    - Mobile responsive drawer menu.
@@ -21,11 +21,11 @@ Official frontend web application for **Ace Training and Placement Academy** —
    - **Live Simulator Card**: Interactive ARM Cortex-M4 STM32 FreeRTOS telemetry code window.
 
 3. **About Us (`AboutUs`)**:
-   - **Our Mission**: *Ace Training and Placement Academy was founded with a singular focus: to close the gender gap in core hardware and firmware engineering by creating a center of excellence where women master the toughest real-time embedded technologies.*
+   - **Our Mission**: *ACE Embedded Training and Placement Academy was founded with a singular focus: to close the gender gap in core hardware and firmware engineering by creating a center of excellence where women master the toughest real-time embedded technologies.*
    - **The Ace Standard**: *We reject passive video lectures and outdated textbook exercises. Every cohort at Ace is capped to ensure personalized code reviews, 1-on-1 hardware debugging sessions, and direct access to mentors who actively build commercial embedded products.*
    - Standards strip: Capped Cohorts (max 20), 1-on-1 Hardware Debugging, Commercial Firmware (MISRA-C), Active R&D Mentors.
 
-4. **Why Ace Academy? (`WhyAce`)**:
+4. **Why ACE Embedded? (`WhyAce`)**:
    - **Value Proposition**: Detailed 4-pillar architecture:
      1. **100% Real-Time Hardware Labs** (STM32, ARM Cortex-M4, RTOS, Logic Analyzers, Oscilloscopes)
      2. **Mentorship by Industry Veterans** (Practicing embedded architects with 10+ years R&D experience)

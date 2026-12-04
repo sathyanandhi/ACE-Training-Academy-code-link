@@ -77,10 +77,10 @@ export default function WhyAce() {
             </span>
           </div>
           <h2>
-            Why Ace Academy?
+            Why Choose ACE Embedded?
           </h2>
           <p>
-            The core electronics and embedded systems industry demands hands-on precision, yet traditional education stops at theory. Ace Training and Placement Academy bridges that gap exclusively for women engineers—combining deep-tech mastery with dedicated career placement.
+            Traditional education stops at theory but the core electronics and embedded systems industry demands hands-on precision, yet traditional education stops at theory. ACE Embedded Training and Placement Academy bridges that gap exclusively for women engineers—combining deep-tech mastery with dedicated career placement.
           </p>
         </div>
 
@@ -89,23 +89,26 @@ export default function WhyAce() {
           {pillars.map((pillar) => {
             const IconComponent = pillar.icon;
             return (
-              <div key={pillar.id} className="glass-card pillar-card">
+              <div
+                key={pillar.id}
+                className="glass-card pillar-card group transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl"
+              >
                 <div>
-                  <div className="flex items-center justify-between" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '16px' }}>
-                    <div className={`pillar-icon-box ${pillar.iconClass}`}>
+                  <div className="mb-4 flex items-start justify-between">
+                    <div className={`pillar-icon-box ${pillar.iconClass} transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-110`}>
                       <IconComponent size={26} />
                     </div>
                     <span className={pillar.badgeClass}>{pillar.badge}</span>
                   </div>
 
-                  <h3>{pillar.title}</h3>
+                  <h3 className="transition-colors duration-200 group-hover:text-sky-700">{pillar.title}</h3>
                   <p>{pillar.description}</p>
                 </div>
 
-                <ul className="pillar-feature-list" style={{ marginTop: '16px', borderTop: '1px solid rgba(255,255,255,0.06)', paddingTop: '16px' }}>
+                <ul className="pillar-feature-list mt-4 border-t border-slate-200/80 pt-4">
                   {pillar.highlights.map((highlight, index) => (
-                    <li key={index}>
-                      <CheckCircle2 size={16} style={{ color: '#38bdf8', flexShrink: 0 }} />
+                    <li key={index} className="transition-transform duration-200 group-hover:translate-x-1">
+                      <CheckCircle2 size={16} className="shrink-0 text-sky-500" />
                       <span>{highlight}</span>
                     </li>
                   ))}

@@ -4,7 +4,7 @@ import { GraduationCap, Briefcase, RefreshCw, FileText, CheckSquare, PhoneCall, 
 export default function Admissions({ onOpenApply, onOpenDiagnostic }) {
   const applicants = [
     {
-      title: 'Final-Year Students & Graduates',
+      title: 'Engineering Students & Graduates',
       desc: 'Final-year students or graduates in ECE, EEE, E&I, Mechatronics, or Computer Science eager to bypass IT mass recruitment and secure core R&D product roles.',
       icon: GraduationCap,
       borderClass: '',
@@ -70,10 +70,10 @@ export default function Admissions({ onOpenApply, onOpenDiagnostic }) {
           {/* Who Can Apply */}
           <div>
             <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-              <h3 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#fff', marginBottom: '8px' }}>
+              <h3 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#0f172a', marginBottom: '8px' }}>
                 Who Can Apply?
               </h3>
-              <p style={{ color: '#94a3b8', fontSize: '0.98rem' }}>
+              <p style={{ color: '#475569', fontSize: '0.98rem' }}>
                 Engineers from diverse paths who share a passion for hardware-software integration.
               </p>
             </div>
@@ -82,17 +82,22 @@ export default function Admissions({ onOpenApply, onOpenDiagnostic }) {
               {applicants.map((app, idx) => {
                 const IconComponent = app.icon;
                 return (
-                  <div key={idx} className={`glass-card eligibility-card ${app.borderClass}`}>
+                  <div
+                    key={idx}
+                    className={`glass-card eligibility-card ${app.borderClass} group transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl`}
+                  >
                     <div>
-                      <div className="pillar-icon-box pillar-icon-cyan" style={{ width: '46px', height: '46px', marginBottom: '16px' }}>
+                      <div className="pillar-icon-box pillar-icon-cyan mb-4 transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-110" style={{ width: '46px', height: '46px' }}>
                         <IconComponent size={22} />
                       </div>
-                      <h3>{app.title}</h3>
+                      <h3 className="transition-colors duration-200 group-hover:text-sky-700">{app.title}</h3>
                       <p>{app.desc}</p>
                     </div>
                     <div className="eligibility-tags">
                       {app.tags.map((tag, tIdx) => (
-                        <span key={tIdx} className="eligibility-tag">{tag}</span>
+                        <span key={tIdx} className="eligibility-tag transition-transform duration-200 hover:-translate-y-0.5 hover:bg-sky-50 hover:text-sky-700">
+                          {tag}
+                        </span>
                       ))}
                     </div>
                   </div>
@@ -104,10 +109,10 @@ export default function Admissions({ onOpenApply, onOpenDiagnostic }) {
           {/* Admission Process */}
           <div>
             <div style={{ textAlign: 'center', marginBottom: '32px' }}>
-              <h3 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#fff', marginBottom: '8px' }}>
+              <h3 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#0f172a', marginBottom: '8px' }}>
                 Admission Process
               </h3>
-              <p style={{ color: '#94a3b8', fontSize: '0.98rem' }}>
+              <p style={{ color: '#475569', fontSize: '0.98rem' }}>
                 A streamlined, 3-step evaluation designed to assess potential, not rote memory.
               </p>
             </div>
@@ -115,9 +120,12 @@ export default function Admissions({ onOpenApply, onOpenDiagnostic }) {
             <div className="process-timeline">
               {steps.map((step) => {
                 return (
-                  <div key={step.num} className="process-step-card">
-                    <div className="step-badge">{step.num}</div>
-                    <h4>{step.title}</h4>
+                  <div
+                    key={step.num}
+                    className="process-step-card group transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-xl"
+                  >
+                    <div className="step-badge transition-transform duration-300 group-hover:scale-110">{step.num}</div>
+                    <h4 className="transition-colors duration-200 group-hover:text-sky-700">{step.title}</h4>
                     <p>{step.desc}</p>
                   </div>
                 );

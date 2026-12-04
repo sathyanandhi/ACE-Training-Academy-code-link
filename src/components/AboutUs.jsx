@@ -24,24 +24,24 @@ export default function AboutUs() {
         {/* Mission and Standards Cards */}
         <div className="about-grid">
           {/* Card 1: Our Mission */}
-          <div className="glass-card about-card-featured">
-            <div className="pillar-icon-box pillar-icon-rose">
+          <div className="glass-card about-card-featured group transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl">
+            <div className="pillar-icon-box pillar-icon-rose transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-110">
               <Target size={28} />
             </div>
             <span className="badge badge-rose" style={{ marginBottom: '8px' }}>Core Purpose</span>
-            <h3 className="about-card-title">Our Mission</h3>
+            <h3 className="about-card-title transition-colors duration-200 group-hover:text-sky-700">Our Mission</h3>
             <p className="about-card-desc">
-              Ace Training and Placement Academy was founded with a singular focus: to close the gender gap in core hardware and firmware engineering by creating a center of excellence where women master the toughest real-time embedded technologies.
+              ACE Embedded Training and Placement Academy was founded with a singular focus: to close the gender gap in core hardware and firmware engineering by creating a center of excellence where women master the toughest real-time embedded technologies.
             </p>
           </div>
 
           {/* Card 2: The Ace Standard */}
-          <div className="glass-card about-card-featured">
-            <div className="pillar-icon-box pillar-icon-cyan">
+          <div className="glass-card about-card-featured group transition-all duration-300 ease-out hover:-translate-y-2 hover:shadow-2xl">
+            <div className="pillar-icon-box pillar-icon-cyan transition-transform duration-300 group-hover:-translate-y-1 group-hover:scale-110">
               <Flame size={28} />
             </div>
             <span className="badge badge-emerald" style={{ marginBottom: '8px' }}>Zero Compromise</span>
-            <h3 className="about-card-title">The Ace Standard</h3>
+            <h3 className="about-card-title transition-colors duration-200 group-hover:text-sky-700">The Ace Standard</h3>
             <p className="about-card-desc">
               We reject passive video lectures and outdated textbook exercises. Every cohort at Ace is capped to ensure personalized code reviews, 1-on-1 hardware debugging sessions, and direct access to mentors who actively build commercial embedded products.
             </p>
@@ -50,32 +50,32 @@ export default function AboutUs() {
 
         {/* 4 Pillars of Ace Standard */}
         <div className="standards-strip">
-          <div className="standard-item">
-            <div className="std-icon">
+          <div className="standard-item group transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <div className="std-icon flex justify-center transition-transform duration-300 group-hover:scale-110">
               <Users size={24} />
             </div>
             <h5>Capped Cohorts</h5>
             <p>Strict limit of 20 seats per cohort to guarantee individual mentor review</p>
           </div>
 
-          <div className="standard-item">
-            <div className="std-icon">
+          <div className="standard-item group transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <div className="std-icon flex justify-center transition-transform duration-300 group-hover:scale-110">
               <Microchip size={24} />
             </div>
             <h5>1-on-1 Hardware Debugging</h5>
             <p>Hands-on sessions with mixed-signal scopes, JTAG, and logic analyzers</p>
           </div>
 
-          <div className="standard-item">
-            <div className="std-icon">
+          <div className="standard-item group transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <div className="std-icon flex justify-center transition-transform duration-300 group-hover:scale-110">
               <GitPullRequest size={24} />
             </div>
             <h5>Commercial Firmware</h5>
             <p>Adherence to MISRA-C rules, FreeRTOS architectures, and safe drivers</p>
           </div>
 
-          <div className="standard-item">
-            <div className="std-icon">
+          <div className="standard-item group transition-all duration-300 hover:-translate-y-2 hover:shadow-lg">
+            <div className="std-icon flex justify-center transition-transform duration-300 group-hover:scale-110">
               <ShieldCheck size={24} />
             </div>
             <h5>Active R&amp;D Mentors</h5>
